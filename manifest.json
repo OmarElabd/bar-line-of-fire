@@ -1,0 +1,15 @@
+{
+	"id": "gui_line_of_fire_preview",
+	"version": "1.0.0",
+	"display_name": "Line of Fire Preview",
+	"author": "OmarElabd",
+	"discord_link": "",
+	"github_link": "https://github.com/OmarElabd/bar-line-of-fire",
+	"description": "Shades a turret's or unit's range to show where it can actually hit: green clear, red blocked by terrain, orange blocked by wrecks, trees or your own units. Works during build placement, including before the game starts.",
+	"last_updated": "2026-12-04T05:18:47.000Z",
+	"keybindings": [
+		{
+			"action": "lineoffire_view"
+		}
+	]
+}
